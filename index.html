@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>رحلة تعلم CSS | مبادرة نون</title>
+    <!-- أيقونة الموقع -->
+    <link
+      rel="icon"
+      href="https://img.icons8.com/fluency/48/00ffa3/source-code.png"
+      type="image/png"
+    />
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <div class="container navbar">
+        <div class="logo">
+          <i class="fas fa-code"></i> Code<span>Journey</span>
+        </div>
+        <nav>
+          <ul>
+            <li><a href="#tasks">التاسكات</a></li>
+            <li><a href="#about">من أنا</a></li>
+            <li><a href="#feedback">رأيك</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <h1>مرحباً بك في <span class="neon-text">مبادرة نون</span></h1>
+        <p>اختبر معلوماتك في CSS.. فكر في الحل ثم تحقق من الإجابة!</p>
+        <a href="#tasks" class="btn">ابدأ التحدي</a>
+      </div>
+    </section>
+
+    <!-- ================= قسم التاسكات (الترتيب الأول) ================= -->
+    <section id="tasks" class="tasks-section">
+      <div class="container">
+        <h2 class="section-title">تحديات CSS 🚀</h2>
+        <p class="section-subtitle">
+          اقرأ السؤال، جاوب مع الشباب، ثم اضغط "إظهار الحل" للتأكد.
+        </p>
+
+        <!-- سيتم توليد الأسئلة هنا -->
+        <div class="tasks-grid" id="tasks-container"></div>
+
+        <!-- العداد -->
+        <div class="progress-container">
+          <p>التقدم: <span id="progress-text">0</span> / 18</p>
+          <div class="progress-bar-bg">
+            <div class="progress-bar-fill" id="progress-bar"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= قسم عني (الترتيب الثاني) ================= -->
+    <div class="container" id="about">
+      <h2 class="section-title">من أنا؟ 👨‍💻</h2>
+      <div class="about-section">
+        <div class="about-image">
+          <img
+            src="./myself.svg"
+            alt="Mostafa Abd El-naeam"
+          />
+        </div>
+        <div class="about-info">
+          <h3>Mostafa Abd El-naeam</h3>
+          <span class="job-title"
+            >MEAN Stack Developer | Technical Instructor | Startup Founder</span
+          >
+          <p>
+            مطور ويب متخصص في بناء تطبيقات الـ Front-End باستخدام Angular. مؤسس
+            Code Journey، مبادرة لتعليم البرمجة بشكل عملي.
+          </p>
+          <p>
+            أقود فرق تقنية وتعليمية، وأركز في شرحي على التبسيط والتطبيق العملي
+            المباشر. هدفي إنك تطلع من الميتنج فاهم ومطبق بإيدك.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= فورم الفيدباك (تليجرام) ================= -->
+    <div class="container" id="feedback">
+      <h2 class="section-title">رأيك يهمنا 💬</h2>
+      <div class="feedback-box">
+        <form id="telegramForm" onsubmit="sendMessage(event)">
+          <div class="form-group">
+            <label>الاسم:</label>
+            <input type="text" id="name" placeholder="اكتب اسمك هنا" required />
+          </div>
+          <div class="form-group">
+            <label>الرسالة:</label>
+            <textarea
+              id="message"
+              rows="4"
+              placeholder="اكتب رأيك أو إجابتك..."
+              required
+            ></textarea>
+          </div>
+          <button type="submit" class="btn" style="width: 100%">
+            إرسال للبوت <i class="fas fa-paper-plane"></i>
+          </button>
+          <p id="feedback-status"></p>
+        </form>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-column about-column">
+            <h4><i class="fas fa-rocket"></i> عن Code Journey</h4>
+            <p>
+              مبادرة تعليمية أسسها مصطفى عبد النعيم لتمكين الشباب من دخول عالم
+              البرمجة بخطوات عملية.
+            </p>
+          </div>
+          <div class="footer-column contact-column">
+            <h4><i class="fas fa-envelope"></i> تواصل معي شخصيًا</h4>
+            <ul class="contact-list">
+              <li>
+                <i class="fab fa-whatsapp"></i
+                ><a href="https://wa.me/201114938410" target="_blank">واتساب</a>
+              </li>
+              <li>
+                <i class="fas fa-at"></i
+                ><a href="mailto:mnaeam10@gmail.com">mnaeam10@gmail.com</a>
+              </li>
+              <li>
+                <i class="fas fa-globe"></i
+                ><a href="https://mostafa-naeam.vercel.app/" target="_blank"
+                  >الموقع الرسمي</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="footer-column follow-column">
+            <h4><i class="fas fa-share-alt"></i> تابعنا</h4>
+            <div class="social-icons">
+              <a
+                href="https://www.linkedin.com/in/mostafanaeam/"
+                target="_blank"
+                ><i class="fab fa-linkedin"></i
+              ></a>
+              <a href="https://github.com/Mostafanaeam" target="_blank"
+                ><i class="fab fa-github"></i
+              ></a>
+              <a
+                href="https://www.linkedin.com/company/code-journey25/"
+                target="_blank"
+                ><i class="fab fa-linkedin-in"></i><span>CJ</span></a
+              >
+              <a href="https://wa.me/201555303227" target="_blank"
+                ><i class="fab fa-whatsapp"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>
+            &copy; 2025 Code Journey | تم التطوير بحب ❤️ بواسطة مصطفى عبد
+            النعيم.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
